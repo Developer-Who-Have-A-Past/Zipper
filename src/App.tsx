@@ -128,7 +128,6 @@ function Create() {
       <input
         ref={folderInput}
         type="file"
-        // @ts-expect-error non-standard but widely supported
         webkitdirectory=""
         onChange={(e) => e.target.files && setFiles(Array.from(e.target.files))}
       />
